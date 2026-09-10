@@ -12,4 +12,4 @@ class Solution:
 
       res[key].append(word)
 
-    return list(res.values)
+    return list(res.values) 
